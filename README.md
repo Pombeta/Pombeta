@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Fala, eu sou o Fred
 
-<!--
-**Pombeta/Pombeta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudante de programação  
+☕ Aprendendo Java  
+🚀 Criando projetos para evoluir como desenvolvedor
 
-Here are some ideas to get you started:
+## 🛠 Tecnologias
+- Java
+- Lógica de Programação
+- Git
+- GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Atualmente estudando
+- Programação orientada a objetos
+- Estruturas de dados
+
+## 🚀 Objetivo
+Me tornar um desenvolvedor profissional e construir projetos cada vez mais complexos.
